@@ -1,7 +1,6 @@
-const express = requiere ('espress')
+const express = require('express')
 const router = express.Router()
 
-
-router.use ('/worker/users', require('./worker/users'))
+router.use('/worker/users', require('./worker/users'))
 
 module.exports = router

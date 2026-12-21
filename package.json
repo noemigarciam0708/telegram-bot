@@ -1,22 +1,22 @@
 {
-  "name": "telegram-bot",
+  "name": "telegram-bot-2027",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/noemigarciam0708/telegram-bot#readme",
+  "homepage": "https://github.com/carlosseda/telegram-bot-2027#readme",
   "bugs": {
-    "url": "https://github.com/noemigarciam0708/telegram-bot/issues"
+    "url": "https://github.com/carlosseda/telegram-bot-2027/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/noemigarciam0708/telegram-bot.git"
+    "url": "git+https://github.com/carlosseda/telegram-bot-2027.git"
   },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-   "test": "echo \"Error: no test specified\" && exit 1",
-   "start": "node --env-file=.env index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env index.js",
     "dev": "node --env-file=.env --watch index.js"
   },
   "dependencies": {
