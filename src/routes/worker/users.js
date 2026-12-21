@@ -1,8 +1,8 @@
 const express = require('express')
 const router = express.Router()
-const controller = require('../../controllers/worker/user-controller.js')
+const controller = require('../../controllers/worker/conversations-controller.js')
 
-router.get('/:id', controller.findOne)
+router.get('/:id/:categoria/:subcategoria', controller.findOne)
 router.post('/', controller.create)
 router.get('/', controller.findAll)
 
